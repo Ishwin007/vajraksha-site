@@ -1,0 +1,55 @@
+# Publishes this website on GitHub Pages:
+#   - site/ (the VajrAksha privacy policy), as is;
+#   - daily, the known-malware-link fingerprint pieces built from URLhaus
+#     (malware-links/v1/<3 hex>.txt). Only SHA-256 fingerprints are
+#     published, never readable links. The pieces are built fresh on each
+#     run and are never committed to this repository.
+#
+# One-time setup:
+#   - Settings -> Pages -> Build and deployment -> Source: "GitHub Actions".
+#   - Settings -> Secrets and variables -> Actions -> New repository secret
+#     ABUSECH_AUTH_KEY (free key from https://auth.abuse.ch/). Without it,
+#     the site is still published, just without the pieces.
+name: Publish website
+on:
+  schedule:
+    - cron: "30 1 * * *"   # 07:00 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Assemble site
+        run: |
+          mkdir -p _site
+          cp -r site/. _site/
+      - name: Build malware-link fingerprint pieces
+        env:
+          ABUSECH_AUTH_KEY: ${{ secrets.ABUSECH_AUTH_KEY }}
+        run: python -I tools/build_urlhaus_blocklist.py _site/malware-links/v1
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

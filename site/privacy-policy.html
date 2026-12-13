@@ -1,0 +1,304 @@
+<title>VajrAksha Privacy Policy</title>
+<style>
+  :root {
+    --bg: #FBF7F8;
+    --surface: #FFFFFF;
+    --text: #221A1C;
+    --text-muted: #6B5A5D;
+    --accent: #D94F70;
+    --accent-dark: #B23A58;
+    --border: #EBDFE1;
+    --tick: #1F8A4C;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #181113;
+      --surface: #221A1C;
+      --text: #F4EAEB;
+      --text-muted: #BC9EA2;
+      --accent: #F0759A;
+      --accent-dark: #D94F70;
+      --border: #3A2C2F;
+      --tick: #4ADE80;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #181113;
+    --surface: #221A1C;
+    --text: #F4EAEB;
+    --text-muted: #BC9EA2;
+    --accent: #F0759A;
+    --accent-dark: #D94F70;
+    --border: #3A2C2F;
+    --tick: #4ADE80;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.65;
+    font-size: 16px;
+  }
+  h1, h2 {
+    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    text-wrap: balance;
+    color: var(--text);
+  }
+  .wrap {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+  header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    margin-bottom: 48px;
+  }
+  .mark {
+    width: 46px;
+    height: 46px;
+  }
+  header .name {
+    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    font-size: 15px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  h1 {
+    font-size: 34px;
+    margin: 4px 0 0;
+    font-weight: 600;
+  }
+  .meta {
+    font-family: ui-monospace, "SFMono-Regular", Consolas, monospace;
+    font-size: 13px;
+    color: var(--text-muted);
+    letter-spacing: 0.02em;
+  }
+  .lede {
+    font-size: 18px;
+    color: var(--text-muted);
+    max-width: 60ch;
+    margin: 0;
+  }
+
+  nav.toc {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin: 40px 0 56px;
+  }
+  nav.toc .label {
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 10px;
+    display: block;
+  }
+  nav.toc ol {
+    margin: 0;
+    padding-left: 20px;
+    columns: 2;
+    column-gap: 24px;
+  }
+  nav.toc li { margin-bottom: 6px; break-inside: avoid; }
+  nav.toc a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 14.5px;
+  }
+  nav.toc a:hover, nav.toc a:focus-visible { color: var(--accent); }
+
+  section {
+    margin: 52px 0;
+    scroll-margin-top: 24px;
+  }
+  section h2 {
+    font-size: 22px;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin: 0 0 16px;
+  }
+  section h2 .num {
+    color: var(--accent);
+    font-family: ui-monospace, "SFMono-Regular", Consolas, monospace;
+    font-size: 16px;
+    font-weight: 500;
+  }
+  p { max-width: 66ch; }
+  ul.plain { padding-left: 22px; max-width: 66ch; }
+  ul.plain li { margin-bottom: 8px; }
+
+  .fact-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin: 20px 0;
+  }
+  .fact {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 8px;
+    padding: 14px 18px;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .fact .tick {
+    color: var(--tick);
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .fact p { margin: 0; font-size: 15px; }
+
+  a.inline { color: var(--accent-dark); }
+  :root:not([data-theme="light"]) a.inline { color: var(--accent); }
+  :root[data-theme="dark"] a.inline { color: var(--accent); }
+
+  .contact-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 28px;
+    text-align: left;
+  }
+  .contact-card .email {
+    font-family: ui-monospace, "SFMono-Regular", Consolas, monospace;
+    font-size: 18px;
+    color: var(--accent-dark);
+  }
+  :root:not([data-theme="light"]) .contact-card .email { color: var(--accent); }
+  :root[data-theme="dark"] .contact-card .email { color: var(--accent); }
+
+  footer {
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 13px;
+  }
+
+  ::selection { background: var(--accent); color: white; }
+</style>
+
+<div class="wrap">
+  <header>
+    <svg class="mark" viewBox="0 0 108 108" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="54" cy="54" r="49" fill="none" stroke="#D94F70" stroke-width="2.5"/>
+      <path fill="none" stroke="#D94F70" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"
+        d="M54,10 L79.9,89.6 L12.2,40.4 L95.9,40.4 L28.1,89.6 Z" />
+      <path fill="#D94F70" d="M54,44 L66,54 L54,64 L42,54 Z" />
+    </svg>
+    <div>
+      <div class="name">VajrAksha</div>
+      <h1>Privacy Policy</h1>
+    </div>
+    <p class="meta">Last updated 1 September 2026</p>
+    <p class="lede">The short version: VajrAksha doesn't collect your personal information. This page explains exactly what that means, in plain language, with no exceptions buried in the fine print.</p>
+  </header>
+
+  <nav class="toc" aria-label="Table of contents">
+    <span class="label">On this page</span>
+    <ol>
+      <li><a href="#what-is">1. What VajrAksha is</a></li>
+      <li><a href="#collect">2. Information we collect</a></li>
+      <li><a href="#share">3. What ever leaves your device</a></li>
+      <li><a href="#storage">4. What's stored, and where</a></li>
+      <li><a href="#thirdparty">5. Third-party services</a></li>
+      <li><a href="#permissions">6. Permissions</a></li>
+      <li><a href="#children">7. Children's privacy</a></li>
+      <li><a href="#choices">8. Your choices</a></li>
+      <li><a href="#changes">9. Changes to this policy</a></li>
+      <li><a href="#contact">10. Contact us</a></li>
+    </ol>
+  </nav>
+
+  <section id="what-is">
+    <h2><span class="num">01</span> What VajrAksha is</h2>
+    <p>VajrAksha is a free Android app that checks links — from text messages, WhatsApp, email, or anywhere else on your phone — before you open them, and warns you in plain language if something looks unsafe. It also lets you paste or type a suspicious message and check it for common scam patterns. This policy covers the VajrAksha app only, and is written to align with India's Digital Personal Data Protection Act, 2023 (DPDPA).</p>
+  </section>
+
+  <section id="collect">
+    <h2><span class="num">02</span> Information we collect</h2>
+    <p>VajrAksha does not collect, request, or store any personal information about you. There is no account, no sign-up, no name, no phone number, no location, and no advertising identifier collected by this app.</p>
+    <div class="fact-grid">
+      <div class="fact"><span class="tick">✓</span><p>No account or sign-up of any kind</p></div>
+      <div class="fact"><span class="tick">✓</span><p>No reading of your messages, WhatsApp, or contacts</p></div>
+      <div class="fact"><span class="tick">✓</span><p>No browsing history stored, on-device or off</p></div>
+      <div class="fact"><span class="tick">✓</span><p>No analytics SDK, no advertising SDK, no crash-reporting SDK that phones home</p></div>
+    </div>
+  </section>
+
+  <section id="share">
+    <h2><span class="num">03</span> What ever leaves your device</h2>
+    <p>VajrAksha's own code sends data off your device in exactly one situation, and one only: when a link's safety can't be determined using the checks already on your phone, its web address (and nothing else) is sent to <strong>Google's Safe Browsing service</strong> for a second opinion. Your identity, messages, and contacts are never included in that request — and a web address on its own doesn't identify who is asking about it, so this check does not involve your personal data at all.</p>
+    <p>There is one further exception, and it only happens if you choose it: on the "we couldn't check this link" screen, an optional <strong>"Tell us about this link"</strong> button opens your own email app with a report pre-filled (the link, app version, language, and Android version — never your name or any personal detail). VajrAksha does not send this itself; it only opens your email app, and nothing is sent unless you personally tap send.</p>
+    <p>Checking a message works mostly the same way: the wording you paste or type is analyzed on your phone only, is never sent anywhere, and is discarded immediately after showing you a result. If that message contains a web link, VajrAksha also checks the link itself — the same as described above, including the same possible Google Safe Browsing request for just that link's address if VajrAksha's on-device checks can't determine its safety. The rest of your message is never included in that request.</p>
+  </section>
+
+  <section id="storage">
+    <h2><span class="num">04</span> What's stored, and where</h2>
+    <p>VajrAksha keeps a small, private count on your phone of how many links it has checked and how each one was classified (safe, risky file, dangerous, or unknown) — purely so the app's own home screen can show you a summary. This count:</p>
+    <ul class="plain">
+      <li>never includes the actual links or any browsing history,</li>
+      <li>stays on your device, in the app's own private storage,</li>
+      <li>is never transmitted anywhere, and</li>
+      <li>is deleted automatically if you uninstall the app.</li>
+    </ul>
+    <p>Message text you check is never stored at all, on-device or off — it exists only in memory for the moment it takes to show you a result.</p>
+  </section>
+
+  <section id="thirdparty">
+    <h2><span class="num">05</span> Third-party services</h2>
+    <p>The only third-party service VajrAksha communicates with is <strong>Google Safe Browsing</strong>, used to check a link's safety when VajrAksha's own on-device checks are inconclusive. Google's handling of that request is governed by <a class="inline" href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. VajrAksha does not share data with any other third party, advertiser, or data broker.</p>
+  </section>
+
+  <section id="permissions">
+    <h2><span class="num">06</span> Permissions</h2>
+    <p>VajrAksha requests two permissions:</p>
+    <ul>
+      <li><strong>Internet access</strong> — needed to reach Google Safe Browsing.</li>
+      <li><strong>Camera</strong> — used only for the optional "Scan a QR code" feature, and only while that screen is open on your own screen. VajrAksha does not save or transmit any picture or video — each camera frame is checked for a QR code on your device and immediately discarded. The camera is never active anywhere else in the app, including in the background.</li>
+    </ul>
+    <p>It does not request access to your contacts, SMS, call log, storage, location, or microphone.</p>
+  </section>
+
+  <section id="children">
+    <h2><span class="num">07</span> Children's privacy</h2>
+    <p>VajrAksha is designed to be safe for use by people of all ages, including children, precisely because it collects no personal information from anyone, regardless of age. VajrAksha never asks your age, because it doesn't need to — there is nothing it does differently, or collects differently, for a child than for an adult. We do not knowingly collect personal information from children, and given the app's design, there is none for it to collect.</p>
+  </section>
+
+  <section id="choices">
+    <h2><span class="num">08</span> Your choices</h2>
+    <p>Because VajrAksha doesn't collect personal data, there's no account to delete and no data export to request. If you'd like your on-device usage count reset, uninstalling the app removes it completely. If you have any concern about how the app behaves, see Contact Us below.</p>
+  </section>
+
+  <section id="changes">
+    <h2><span class="num">09</span> Changes to this policy</h2>
+    <p>If this policy ever changes — for example, if a future version of VajrAksha adds a new feature that changes what data is handled — this page will be updated and the "last updated" date above will change accordingly. We won't reduce your privacy protections without making that change clearly visible here.</p>
+  </section>
+
+  <section id="contact">
+    <h2><span class="num">10</span> Contact us</h2>
+    <div class="contact-card">
+      <p style="margin-top:0;">Questions, concerns, or feedback about VajrAksha or this policy are welcome anytime.</p>
+      <p class="email" style="margin-bottom:0;">vajraksha.reports@gmail.com</p>
+    </div>
+  </section>
+
+  <footer>
+    VajrAksha — a free link-safety app. This page describes the practices of the VajrAksha Android app only.
+  </footer>
+</div>
